@@ -1,0 +1,18 @@
+# Code Readability Scorer
+
+Code Readability Scorer is a Python-based tool that analyzes source code and
+assigns a readability score based on variable naming conventions, comment
+usage, line length, and indentation consistency.
+
+## Features
+- Variable naming analysis
+- Comment density evaluation
+- Line length checking
+- Indentation consistency detection
+- Readability score with suggestions
+
+## How to Run
+1. Run the Python file
+2. Paste your code
+3. Type END on a new line to finish input
+4. View the readability report
